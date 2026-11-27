@@ -1,6 +1,7 @@
 node_modules/
 dist/
 data/
+eval-results.json
 .env*
 !.env.example
 *.log

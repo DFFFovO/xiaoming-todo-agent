@@ -1,1 +1,3 @@
-{ "ignorePatterns": ["dist/**", "package-lock.json"] }
+{
+  "ignorePatterns": ["dist/**", "package-lock.json", "SUBMIT.md", "AGENTS.md", "eval-results.json"]
+}
